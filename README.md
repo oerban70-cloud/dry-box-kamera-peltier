@@ -14,7 +14,7 @@ jamur — buzzer berbunyi sebagai peringatan segel kotak bocor atau
 Peltier tidak bekerja.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/KuOxwjMUops
 
 ## Komponen
 
